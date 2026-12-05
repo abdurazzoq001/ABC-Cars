@@ -1,0 +1,90 @@
+.navbar {
+  width: 1300px;
+  margin: auto;
+  margin-bottom: 40px;
+
+  &__top {
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    width: 1300px;
+  }
+
+  &__hr {
+    width: 30px;
+    border: 2.5px solid;
+    border-radius: 5px;
+    margin-bottom: 3px;
+  }
+
+  &__img {
+    width: 150px;
+  }
+
+  &__burger {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__img2 {
+    width: 60px;
+  }
+
+  &__tenyears {
+    display: flex;
+    flex-wrap: wrap;
+    width: 180px;
+    border-left: 2px solid;
+    padding-left: 10px;
+    word-spacing: 2px;
+  }
+
+  &__ul {
+    display: flex;
+    gap: 20px;
+    font-size: 12px;
+  }
+
+  &__call {
+    &-top {
+      display: flex;
+      align-items: center;
+    }
+    text-align: end;
+
+    &-top > img {
+      width: 20px;
+    }
+  }
+
+  &__btn {
+    background: #ca0100;
+    border-radius: 6px;
+    padding: 10px 10px;
+    border: 0;
+    color: white;
+    font-size: 15px;
+  }
+
+  &__bottom{
+    display: flex;
+    width: 1300px;
+    margin-top: 20px;
+    justify-content: space-between;
+  }
+
+  &__ul2 {
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+    gap: 70px;
+  }
+
+  &__right{
+    display: flex;
+    gap: 10px;
+  }
+}

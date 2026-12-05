@@ -1,0 +1,48 @@
+.intro {
+  width: 1300px;
+  margin: auto;
+  padding: 60px 80px 50px 100px;
+  background-color: rgb(240, 233, 233);
+  position: relative;
+  border-radius: 20px;
+
+  &__h1 {
+    width: 700px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 50px;
+  }
+
+  &__h3{
+    font-size: 24px;
+    color: gray;
+  }
+
+  &__img67{
+    margin-top: 100px;
+  }
+
+  &__img2 {
+    position: absolute;
+    top: 150px;
+    right: 200px;
+    width: 600px;
+    z-index: 3;
+  }
+
+  &__img3 {
+    position: absolute;
+    top: 150px;
+    right: 70px;
+    width: 400px;
+    z-index: 2;
+  }
+
+  &__img4 {
+    position: absolute;
+    z-index: 1;
+    top: 150px;
+    right:    0px;
+    width: 300px;
+  }
+}
