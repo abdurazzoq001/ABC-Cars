@@ -1,0 +1,38 @@
+.otziv {
+  width: 1200px;
+  margin: auto;
+  margin-top: 50px;
+  &__cards{
+    display: flex;
+    width: 1200px;
+    justify-content: space-between;
+  }
+
+  &__card{
+    width: 340px;
+    background-color: rgb(240, 238, 238);
+    border-radius: 20px;
+    height: 400px;
+  }
+
+  &__top{
+    width: 340px;
+  }
+
+  &__bottom{
+    padding: 10px;
+  }
+
+  &__title{
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  &__text{
+    font-size: 13px;
+  }
+
+  &__h1{
+    margin-bottom: 20px;
+  }
+}

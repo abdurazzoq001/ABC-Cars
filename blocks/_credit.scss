@@ -1,0 +1,27 @@
+.credit{
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background-color: rgb(241, 236, 236);
+  border-radius: 20px;
+  width: 1500px;
+  padding-left: 150px;
+  padding-right: 150px;
+  margin: auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+
+  &__h1{
+    margin-bottom: 20px;
+  }
+
+  &__zeros{
+    width: 300px;
+    display: flex;
+    gap: 220px;
+    margin-bottom: 10px;
+  }
+
+  &__zero1{
+    width: 90px;
+  }
+}
